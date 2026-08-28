@@ -1,0 +1,13 @@
+{
+  "standard_number": "IS XXXX",
+  "title": "Official standard title",
+  "scope": "Verified scope summary suitable for search. Do not paste restricted full text unless licensed.",
+  "category": "Product category",
+  "status": "Active",
+  "year": "YYYY",
+  "related_standards": "",
+  "source_name": "BIS / Government Gazette / Official Source",
+  "source_url": "https://www.bis.gov.in/",
+  "last_verified": "YYYY-MM-DD",
+  "notes": "Any limitations or verification notes"
+}
