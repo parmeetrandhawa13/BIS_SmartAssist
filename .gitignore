@@ -1,0 +1,12 @@
+.env
+*.db
+*.sqlite
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+chroma_db/
+backend/chroma_db/
+backend/bis_smartassist.db
+test_bis_smartassist.db
